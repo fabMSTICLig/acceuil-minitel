@@ -1,0 +1,3 @@
+[submodule "PyMinitel"]
+	path = PyMinitel
+	url = git@github.com:ge-lem/PyMinitel.git
