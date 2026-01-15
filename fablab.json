@@ -1,0 +1,118 @@
+{
+  "title": "Bienvenue au fablab",
+  "authors": [
+    "L'equipe du fablab"
+  ],
+  "pages": {
+    "start": {
+      "text": "Bienvenue au fablab MASTIC. Le fablab MASTIC est un fablab universitaire. Il accueille des étudiants et des enseignants des différentes composantes et écoles d’ingénieurs de la Communauté Université Grenoble Alpes (Ensimag, Polytech, Ocellia, UFR IM2AG, ENSAG ...), des chercheurs et des doctorants de différents laboratoires (LIG, TIMC-IMAG, Gipsa, ...), des étudiants entrepreneurs (Pépite Osez) et toute personne de la communauté universitaire voulant travailler sur des projets. Le fablab MASTIC se veut un lieu d’échanges où l’ensemble de ses utilisateurs peuvent se rencontrer, discuter et travailler ensemble sur des projets communs.",
+      "choices": [
+        {
+          "text": "Vous souhaitez avoir des informations sur le fablab ?",
+          "target": "infos"
+        },
+        {
+          "text": "Vous avez un projet ?",
+          "target": "projet"
+        }
+      ]
+    },
+    "infos": {
+      "text": "Quelles informations souhaitez vous ?",
+      "choices": [
+        {
+          "text": "Vous voulez tout savoir",
+          "target": "visite"
+        },
+        {
+          "text": "La liste des machines",
+          "target": "machines"
+        },
+        {
+          "text": "Les horraires d'ouverture",
+          "target": "horraires"
+        },
+        {
+          "text": "Les tarifs",
+          "target": "tarifs"
+        },
+        {
+          "text": "Sortir",
+          "target": "fin"
+        }
+      ]
+    },
+    "visite": {
+      "text": "Si vous ne connaissez pas les fablabs, le mieux est de demander une visite du fablab à un des managers. Il vous expliquera comment fonctionne le fablab et vous montrera l'ensemble des outils et machines disponible."
+    },
+    "machines": {
+      "text": "Voici les machines disponible au fablab:\r\n* Découpeuse laser\r\n* Imprimante 3D\r\n* Découpeuse Vinyle\r\n* Thermoformeuse\r\n* Machine à coudre\r\n* CNC\r\n Le fabalab possède également de nombreux outils",
+      "choices": [
+        {
+          "text": "Retour",
+          "target": "infos"
+        }
+      ]
+    },
+    "horraires": {
+      "text": "La plateforme est ouverte de 9h-11h30 et 13h30-17h. Cependant il arrive que le fablab soit fermé pour différentes raisons comme des ateliers ou des cours. L’accès se fait donc de préférence sur rendez vous. Sauf les jeudis après midi qui sont dédiés aux projets perso (voir FabBidouille). Site de réservation : https://resa.fabmastic.imag.fr",
+      "choices": [
+        {
+          "text": "Retour",
+          "target": "infos"
+        },
+        {
+          "text": "Fabbidouille",
+          "target": "fabbid"
+        }
+      ]
+    },
+    "tarifs": {
+      "text": "Utiliser le fablab n'est pas gratuit mais ce n'est pas l'utilisateur final qui paye, mais la structure à laquelle il appartient. Nous avons mis en place un forfait avec les composantes pédagogique et les laboratoires. Vous ne savez pas si votre structure  déjà un forfait, demandez à un manager. Quoiqu'il arrive il est rare que l'on bloque un projet.",
+      "choices": [
+        {
+          "text": "Retour",
+          "target": "infos"
+        }
+      ]
+    },
+    "fin": {
+      "text": "Si vous avez la moindre question, n'hésitez pas à aller demander à un manager. Je vous souhaite bonne continuation."
+    },
+    "projet": {
+      "text": "Quel type de projet ?",
+      "choices": [
+        {
+          "text": "Un projet pro, dans le cadre de vos étude ou de votre travail.",
+          "target": "propro"
+        },
+        {
+          "text": "Un projet personnel en dehors de votre travail.",
+          "target": "fabbid"
+        }
+      ]
+    },
+    "fabbid": {
+      "text": "Les étudiants et les personnels de l'université peuvent venir au fablab les jeudis après-midi (12h-17h) afin de réaliser des projets perso. Après validation de votre projet par les responsables, vous serez accompagné afin de le réaliser. Tout le monde peut utiliser le fablab, il n'y a aucun prérequis technique à avoir. Les projets de réparation ou autour du handicap sont prioritaires par rapport aux autres projets."
+    },
+    "propro": {
+      "text": "Vous voulez réaliser un projet dans le cadre de votre travail.",
+      "choices": [
+        {
+          "text": "Vous savez déjà quels outils ou machines vous avez besoin.",
+          "target": "outconnu"
+        },
+        {
+          "text": "Vous souhaitez être accompagné sur votre projet.",
+          "target": "accomp"
+        }
+      ]
+    },
+    "outconnu": {
+      "text": "C'est très bien. Nous allons quand même discuter de votre projet. En effet, il est important pour nous de connaitre vos projets afin de vous conseillez au mieux.\r\nCepandant vous pouvez dès a présent prendre un RDV sur https://resa.fabmastic.imag.fr, en choisissant l'initiation à la machine que vous souhaitez utiliser. Nous vous formerons sur votre projet."
+    },
+    "accomp": {
+      "text": "Nous accompagnos tous les projets. Vous pouvez prendre un RDV sur https://resa.fabmastic.imag.fr, en choisissant un manageur. Vous ne savez pas qui choisir, prenez au hasard."
+    }
+  }
+}
